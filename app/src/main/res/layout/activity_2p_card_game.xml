@@ -1,0 +1,90 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/background_image"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 放在 GridLayout 上面的 TextView -->
+        <TextView
+            android:id="@+id/textViewTime2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/border_background"
+            android:paddingLeft="20dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="7dp"
+            android:text="時間: 0"
+            android:textSize="24sp" />
+
+        <TextView
+            android:id="@+id/textViewScore3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/border_background"
+            android:paddingLeft="20dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="7dp"
+            android:text="分數: 0"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- GridLayout 放在 TextView 下方 -->
+
+        <TextView
+            android:id="@+id/textViewTurn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="回合: "
+            android:textSize="24sp"
+            android:background="@drawable/border_background"
+            android:paddingLeft="20dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="7dp"/>
+
+        <TextView
+            android:id="@+id/textViewScoreP2_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="對手分數: "
+            android:textSize="24sp"
+            android:background="@drawable/border_background"
+            android:paddingLeft="20dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="7dp"/>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/gridLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:alignmentMode="alignMargins"
+            app:columnCount="3"
+            app:rowCount="4"
+            app:useDefaultMargins="true" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonWordRecord3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="遊戲單字回顧"
+            android:textSize="24sp"
+            android:background="@drawable/button_outline"
+            android:paddingLeft="25dp"
+            android:paddingRight="25dp"/>
+
+    </LinearLayout>
+</ScrollView>

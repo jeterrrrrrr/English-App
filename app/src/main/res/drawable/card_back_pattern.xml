@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 背景花紋（加內邊距） -->
+    <item>
+        <inset android:inset="10dp">
+            <bitmap
+                android:src="@drawable/grid_pattern"
+            android:tileMode="repeat"
+            android:gravity="fill"/>grid_pattern
+        </inset>
+    </item>
+
+    <!-- 外框邊線 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="2dp" android:color="#000000" />
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</layer-list>

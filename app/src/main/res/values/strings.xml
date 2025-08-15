@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">EnglishApp</string>
+    <string name="FIRST_CHAR">first_char</string>
+    <string name="ENGLISH_WORD">english_word</string>
+    <string name="CHINESE_TEXT">chinese_text</string>
+    <string name="LEVEL">level</string>
+    <string name="IS_FAVORITE">is_favorite</string>
+    <string name="PART_OF_SPEECH">part_of_speech</string>
+
+</resources>
